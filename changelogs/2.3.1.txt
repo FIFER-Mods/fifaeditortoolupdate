@@ -10,6 +10,7 @@
 - Import Strands now also brings the thickness texture to faces whose strands didn't have one (Editor)
 - Fixed Add Strand not working in FC 25 (Editor)
 - Fixed Import Face sometimes giving the hair the coeff texture of the face or glasses when importing a face from an older game (Editor)
+- Fixed links cleared in Export to Mod still being saved to the mod and project (Editor)
 - Fixed mods with read-only files failing to update, reinstall or be removed (Mod Manager)
 - Fixed reinstalling a mod failing when one of its numbered part files was missing (Mod Manager)
 - Fixed Ctrl+A not selecting all available mods right after an import or after opening the Mod Manager (Mod Manager)
